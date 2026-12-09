@@ -1,5 +1,5 @@
 # Gratis
-A free and open-source file encryption tool using AES-256-GCM + scrypt
+A file encryption tool using AES-256-GCM + scrypt
 
 ---
 
@@ -10,7 +10,6 @@ The name reflects the project's philosophy:
 - No enforced password rules - you can use "1" if you want, but security is then your responsibility.
 - No hidden keys, backdoors, or centralized control.
 - No telemetry.
-- The tool is free and open for anyone to use, modify, and distribute.
 
 ---
 
@@ -97,16 +96,25 @@ Requirements:
 
 Basic steps:
 
-
+```bash
 mkdir build
 cd build
 cmake ..
 cmake --build .
-
+```
 
 ---
+
 ## Philosophy
 
 Security should not require permission.  
 Privacy should not depend on trust.  
-Freedom means responsibility.  
+Freedom means responsibility.
+
+---
+
+## License
+
+Copyright (c) 2026 uglyRaze. All rights reserved.
+
+The source code is published for demonstration and review purposes only. No permission is granted to use, copy, modify, or distribute this software or its source code without the author's prior written consent.
